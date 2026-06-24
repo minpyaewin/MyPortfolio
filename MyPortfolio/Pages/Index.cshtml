@@ -1,0 +1,140 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Min Pyae Win | Portfolio";
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Min Pyae Win | Portfolio</title>
+    <link rel="stylesheet" href="~/css/portfolio.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="dark">
+
+    <!-- NAV -->
+    <nav id="navbar">
+        <span class="nav-logo">MPW</span>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+            <button id="themeToggle" onclick="toggleTheme()">☀ Light</button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-inner">
+            <p class="eyebrow">C# · ASP.NET Core · Developer</p>
+            <h1 class="hero-name">Min Pyae Win</h1>
+            <p class="hero-sub">Building clean software from scratch.<br />Always learning, always shipping.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn-primary">View Projects</a>
+                <a href="#contact" class="btn-outline">Contact Me</a>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section alt" id="about">
+        <div class="container reveal">
+            <p class="label">About</p>
+            <h2>I build software to solve real problems.</h2>
+            <p class="body-text">I'm Min Pyae Win — a developer on a mission to go from zero to shipping real products. My stack is C# and ASP.NET Core, and I believe the best way to learn is to build things you're genuinely proud of.</p>
+            <p class="body-text">This portfolio is one of my first projects. Every line of code here is a step forward.</p>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+        <div class="container reveal">
+            <p class="label">Skills</p>
+            <h2>What I work with</h2>
+            <div class="badges">
+                <span class="badge">C#</span>
+                <span class="badge">.NET</span>
+                <span class="badge">ASP.NET Core</span>
+                <span class="badge">HTML</span>
+                <span class="badge">CSS</span>
+                <span class="badge">JavaScript</span>
+                <span class="badge">GitHub</span>
+                <span class="badge">Visual Studio</span>
+                <span class="badge">SQL</span>
+                <span class="badge">REST APIs</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section alt" id="projects">
+        <div class="container reveal">
+            <p class="label">Projects</p>
+            <h2>Things I've built</h2>
+            <div class="projects-grid">
+                <div class="card">
+                    <div class="card-top">
+                        <h3>Portfolio Website</h3>
+                        <span class="arrow">↗</span>
+                    </div>
+                    <p>A minimalist personal portfolio built with ASP.NET Core and C#. Features dark/light mode, scroll animations, and a clean responsive layout.</p>
+                    <div class="tags">
+                        <span>C#</span><span>ASP.NET Core</span><span>CSS</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-top">
+                        <h3>Weather Dashboard</h3>
+                        <span class="arrow">↗</span>
+                    </div>
+                    <p>A live weather app that fetches real-time data from a public API and displays forecasts with dynamic icons.</p>
+                    <div class="tags">
+                        <span>C#</span><span>API</span><span>HTML</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-top">
+                        <h3>Quiz App</h3>
+                        <span class="arrow">↗</span>
+                    </div>
+                    <p>An interactive quiz game with score tracking, multiple categories, and an animated results screen.</p>
+                    <div class="tags">
+                        <span>JavaScript</span><span>CSS</span><span>C#</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+        <div class="container reveal contact-center">
+            <p class="label">Contact</p>
+            <h2>Let's connect.</h2>
+            <p class="body-text">Open to opportunities, collaborations, and good conversations about code.</p>
+            <div class="contact-links">
+                <a href="https://github.com/minpyaewin" target="_blank" class="btn-primary">GitHub</a>
+                <a href="https://linkedin.com/in/YOUR_USERNAME" target="_blank" class="btn-outline">LinkedIn</a>
+                <a href="https://www.facebook.com/share/195DGn1xLn/" target="_blank" class="btn-outline">Facebook</a>
+                <a href="https://www.instagram.com/min.pyaewin?igsh=Y2FyZW0xY3UxdzJw" target="_blank" class="btn-outline">Instagram</a>
+                <a href="https://t.me/YOUR_USERNAME" target="_blank" class="btn-outline">Telegram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 MIN PYAE WIN · BUILT WITH ASP.NET CORE</p>
+    </footer>
+
+    <script src="~/js/portfolio.js"></script>
+</body>
+</html>
