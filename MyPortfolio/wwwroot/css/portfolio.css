@@ -62,7 +62,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    transition: background 0.3s, border-bottom 0.3s, backdrop-filter 0.3s;
+    transition: background 0.3s, border-bottom 0.3s;
 }
 
     #navbar.scrolled {
@@ -76,6 +76,8 @@ body {
     font-size: 0.9rem;
     letter-spacing: 0.12em;
     color: var(--text);
+    text-decoration: none;
+    z-index: 101;
 }
 
 .nav-links {
@@ -113,6 +115,78 @@ body {
         color: var(--text);
         border-color: var(--muted);
     }
+
+/* Hamburger button */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    z-index: 101;
+}
+
+    .hamburger span {
+        display: block;
+        width: 22px;
+        height: 2px;
+        background: var(--text);
+        border-radius: 2px;
+        transition: all 0.3s ease;
+    }
+
+/* Mobile styles */
+@media (max-width: 640px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: var(--bg);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2.5rem;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+    }
+
+        .nav-links.open {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .nav-links a {
+            font-size: 1.1rem;
+            letter-spacing: 0.1em;
+        }
+
+    #themeToggle {
+        font-size: 0.9rem;
+        padding: 8px 20px;
+    }
+
+    /* Animate hamburger to X when open */
+    .hamburger.open span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .hamburger.open span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger.open span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+}
 
 /* ===== HERO ===== */
 .hero {
@@ -359,6 +433,8 @@ h2 {
         letter-spacing: 0.03em;
     }
 
+
+
 /* ===== CONTACT LINKS ===== */
 .contact-links {
     display: flex;
@@ -390,3 +466,59 @@ footer {
         opacity: 1;
         transform: translateY(0);
     }
+a.nav-logo {
+    text-decoration: none;
+    color: var(--text);
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+    #navbar {
+        padding: 0 1.2rem;
+    }
+
+    .nav-links {
+        gap: 1rem;
+    }
+
+        .nav-links a {
+            font-size: 0.7rem;
+        }
+
+    #themeToggle {
+        padding: 4px 10px;
+        font-size: 0.7rem;
+    }
+
+    .hero-name {
+        font-size: 2.5rem;
+    }
+
+    .hero-btns {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn-primary, .btn-outline {
+        width: 100%;
+        text-align: center;
+    }
+
+    .contact-links {
+        flex-direction: column;
+        align-items: center;
+    }
+
+        .contact-links a {
+            width: 100%;
+            text-align: center;
+        }
+
+    .container {
+        padding: 0 1.2rem;
+    }
+
+    .section {
+        padding: 64px 0;
+    }
+}

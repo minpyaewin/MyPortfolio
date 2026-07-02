@@ -4,10 +4,10 @@ function toggleTheme() {
     const btn = document.getElementById('themeToggle');
     if (body.classList.contains('dark')) {
         body.classList.replace('dark', 'light');
-        btn.textContent = '☾ Dark';
+        btn.textContent = '☀ Light';
     } else {
         body.classList.replace('light', 'dark');
-        btn.textContent = '☀ Light';
+        btn.textContent = '☾ Dark';
     }
 }
 
@@ -28,3 +28,18 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.15 });
 
 revealEls.forEach(el => observer.observe(el));
+
+// ===== MOBILE MENU =====
+function toggleMenu() {
+    const nav = document.getElementById('navLinks');
+    const btn = document.getElementById('hamburger');
+    nav.classList.toggle('open');
+    btn.classList.toggle('open');
+}
+
+function closeMenu() {
+    const nav = document.getElementById('navLinks');
+    const btn = document.getElementById('hamburger');
+    nav.classList.remove('open');
+    btn.classList.remove('open');
+}
